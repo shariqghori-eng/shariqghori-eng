@@ -3,15 +3,15 @@
 
 # Hi 👋, I'm Shariq Ghori
 
-### Computer Systems Engineer
+### Computer Systems Engineer | Master's Student at NED University
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Systems+Engineer;Building+Practical+Technology+Solutions;Exploring+Networking+and+Cybersecurity;Learning+and+Innovating+Every+Day" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Computer+Systems+Engineer;Master's+Student+at+NED+University;Exploring+Networking+%26+Cybersecurity;Building+Practical+Technology+Solutions" alt="Typing SVG" />
 
 <br/>
 
-[![Steam](https://img.shields.io/badge/Steam-Ghorify-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/Ghorify/)
-[![GitHub](https://img.shields.io/badge/GitHub-shariqghori--eng-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shariqghori-eng)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shariq-ghori-28991527a/)
+[![Steam](https://img.shields.io/badge/STEAM-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/Ghorify/)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shariqghori-eng)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shariq-ghori-28991527a/)
 
 </div>
 
@@ -19,14 +19,17 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Systems Engineer** interested in networking, cybersecurity, software development, and emerging technologies.
+I'm a Computer Systems Engineer currently pursuing my Master's at **NED University of Engineering & Technology**, with an academic focus on **Computer Network & System Security**.
+
+I'm passionate about networking, cybersecurity, software development, embedded systems, and emerging technologies.
 
 - 🎓 BE in Computer Systems Engineering from Muhammad Ali Jinnah University.
-- 🌐 Interested in Computer Networks and Systems Security.
-- 🔐 Exploring cybersecurity, network infrastructure, and system administration.
+- 🎓 Currently pursuing Master's at NED University of Engineering & Technology.
+- 🔐 Academic focus: Computer Network & System Security.
+- 🌐 Interested in network infrastructure, system administration, and cybersecurity.
 - 💻 Working with Python, C++, JavaScript, and web technologies.
 - 🚀 Building practical projects to strengthen my technical skills.
-- 🎯 Focused on continuous learning and professional growth.
+- 📚 Always learning and exploring new technologies.
 
 ---
 
@@ -34,14 +37,17 @@ I'm a **Computer Systems Engineer** interested in networking, cybersecurity, sof
 
 | Degree | Institution | Duration |
 |---|---|---|
-| BE Computer Systems Engineering | Muhammad Ali Jinnah University (MAJU) | 2022 – 2026 |
-| Intended Master's Academic Direction: Computer Network & System Security | NED University of Engineering & Technology | — |
+| Master's – Computer Science | NED University of Engineering & Technology | 2026 – Present |
+| BE – Computer Systems Engineering | Muhammad Ali Jinnah University (MAJU) | 2022 – 2026 |
+
+**Master's Academic Focus:** Computer Network & System Security
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Programming & Web Development
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -49,18 +55,21 @@ I'm a **Computer Systems Engineer** interested in networking, cybersecurity, sof
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Networking & Cybersecurity
+
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Networking](https://img.shields.io/badge/Computer_Networking-0078D4?style=for-the-badge)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-2E8B57?style=for-the-badge)
 
-### Databases & Hardware
+### Databases & Embedded Systems
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
-### Tools
+### Tools & Platforms
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -71,6 +80,7 @@ I'm a **Computer Systems Engineer** interested in networking, cybersecurity, sof
 ## 🚀 Featured Projects
 
 ### 🌐 Cisco Packet Tracer – Network Infrastructure Simulation
+
 - Designed and configured a network infrastructure using Cisco Packet Tracer.
 - Practiced VLAN configuration, IP addressing, and DHCP.
 - Tested network connectivity using ICMP.
@@ -79,15 +89,18 @@ I'm a **Computer Systems Engineer** interested in networking, cybersecurity, sof
 🔗 **[View Project Repository](https://github.com/shariqghori-eng/Cisco-Packet-Tracer-Network-Infrastructure)**
 
 ### 🦯 EYRIS – Smart Assistive Glasses for the Visually Impaired
+
 - Developed an assistive technology prototype for visually impaired users.
 - Integrated ultrasonic sensors for obstacle detection.
 - Used Raspberry Pi and a camera module for object detection.
 - Incorporated audio feedback and GPS-based navigation.
 
 ### 🚁 Drone Development
+
 - Worked on a drone development project involving hardware and embedded systems.
 
 ### 🚦 Traffic Light Controller
+
 - Developed a traffic light controller as a digital systems project.
 
 ---
@@ -95,6 +108,7 @@ I'm a **Computer Systems Engineer** interested in networking, cybersecurity, sof
 ## 📜 Certifications
 
 ### Cisco Implementation and Administration (CCNA 200-301)
+
 - Completed through Coursera.
 - Completed on October 18, 2026.
 
@@ -116,6 +130,16 @@ I'm a **Computer Systems Engineer** interested in networking, cybersecurity, sof
 
 ---
 
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=shariqghori-eng&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+
+</div>
+
+---
+
 ## 🐍 Contribution Graph
 
 <div align="center">
@@ -130,7 +154,7 @@ I'm a **Computer Systems Engineer** interested in networking, cybersecurity, sof
 
 <div align="center">
 
-[![Steam](https://img.shields.io/badge/STEAM-GHORIFY-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/Ghorify/)
+[![Steam](https://img.shields.io/badge/STEAM-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/Ghorify/)
 
 </div>
 
@@ -140,11 +164,11 @@ I'm a **Computer Systems Engineer** interested in networking, cybersecurity, sof
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shariqcsonly@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shariq_Ghori-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shariq-ghori-28991527a/)
-[![YouTube](https://img.shields.io/badge/YouTube-Ghorify_Gaming-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ghorifygaming)
-[![Dev.to](https://img.shields.io/badge/Dev.to-Read_My_Posts-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/shariq_ghori)
-[![Steam](https://img.shields.io/badge/Steam-Ghorify-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/Ghorify/)
+[![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shariqcsonly@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shariq-ghori-28991527a/)
+[![YouTube](https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ghorifygaming)
+[![Dev.to](https://img.shields.io/badge/DEV.TO-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/shariq_ghori)
+[![Steam](https://img.shields.io/badge/STEAM-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/Ghorify/)
 
 </div>
 
