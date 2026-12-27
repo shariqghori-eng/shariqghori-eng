@@ -1,22 +1,17 @@
 
 <div align="center">
 
-# Hi there, I'm Shariq Ghori 👋
+# Hi 👋, I'm Shariq Ghori
 
 ### Computer Systems Engineer
 
-**Networking • Cybersecurity • Artificial Intelligence • Software Development**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=750&lines=Computer+Systems+Engineer;Building+Practical+Technology+Solutions;Exploring+Networking+and+Cybersecurity;Learning+and+Innovating+Every+Day" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Systems+Engineer;Building+Practical+Technology+Solutions;Exploring+Networking+and+Cybersecurity;Learning+and+Innovating+Every+Day" alt="Typing SVG" />
 
 <br/>
 
+[![Steam](https://img.shields.io/badge/Steam-Ghorify-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/Ghorify/)
+[![GitHub](https://img.shields.io/badge/GitHub-shariqghori--eng-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shariqghori-eng)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shariq-ghori-28991527a/)
-[![YouTube](https://img.shields.io/badge/YouTube-Ghorify_Gaming-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ghorifygaming)
-[![Dev.to](https://img.shields.io/badge/DEV.to-Profile-000000?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/shariq_ghori)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shariqcsonly@gmail.com)
-
-<img src="https://komarev.com/ghpvc/?username=shariqghori-eng&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
 
 </div>
 
@@ -24,34 +19,29 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Systems Engineering graduate** passionate about technology, engineering, and developing practical solutions.
+I'm a **Computer Systems Engineer** interested in networking, cybersecurity, software development, and emerging technologies.
 
-My interests span computer networking, cybersecurity, artificial intelligence, software development, and embedded systems. I enjoy exploring new technologies, working on hands-on projects, and continuously improving my technical skills.
-
-I'm also pursuing advanced academic development in **Networking and Systems Security at NED University**.
-
-- 🎓 Computer Systems Engineering graduate.
-- 🌐 Interested in network infrastructure and systems administration.
-- 🔐 Exploring cybersecurity and network security.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 💻 Developing practical software and engineering projects.
-- 🚀 Focused on continuous learning and professional growth.
+- 🎓 BE in Computer Systems Engineering from Muhammad Ali Jinnah University.
+- 🌐 Interested in Computer Networks and Systems Security.
+- 🔐 Exploring cybersecurity, network infrastructure, and system administration.
+- 💻 Working with Python, C++, JavaScript, and web technologies.
+- 🚀 Building practical projects to strengthen my technical skills.
+- 🎯 Focused on continuous learning and professional growth.
 
 ---
 
 ## 🎓 Education
 
-| Qualification | Institution | Specialization |
+| Degree | Institution | Duration |
 |---|---|---|
-| Master's Studies | NED University of Engineering & Technology | Networking and Systems Security |
-| Bachelor's Degree | Muhammad Ali Jinnah University (MAJU) | Computer Systems Engineering |
+| BE Computer Systems Engineering | Muhammad Ali Jinnah University (MAJU) | 2022 – 2026 |
+| Intended Master's Academic Direction: Computer Network & System Security | NED University of Engineering & Technology | — |
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Programming & Web Development
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -59,89 +49,56 @@ I'm also pursuing advanced academic development in **Networking and Systems Secu
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Networking & Cybersecurity
-
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Networking](https://img.shields.io/badge/Computer_Networking-0078D4?style=for-the-badge)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-2E8B57?style=for-the-badge)
 
-- TCP/IP, IP Addressing and Subnetting
-- VLANs, DHCP, DNS and Routing
-- Network Infrastructure Design
-- Network Troubleshooting
-- Network Security Fundamentals
-- Cisco Packet Tracer
-
-### Databases & Embedded Systems
-
+### Databases & Hardware
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
-### Development Tools
-
+### Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. Cisco Packet Tracer — Network Infrastructure Simulation
+### 🌐 Cisco Packet Tracer – Network Infrastructure Simulation
+- Designed and configured a network infrastructure using Cisco Packet Tracer.
+- Practiced VLAN configuration, IP addressing, and DHCP.
+- Tested network connectivity using ICMP.
+- Explored DNS, HTTP, and network access behavior.
 
-[![View Project](https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/shariqghori-eng/Cisco-Packet-Tracer-Network-Infrastructure)
+🔗 **[View Project Repository](https://github.com/shariqghori-eng/Cisco-Packet-Tracer-Network-Infrastructure)**
 
-Designed and configured a simulated network infrastructure for a Computer Training Center using Cisco Packet Tracer.
+### 🦯 EYRIS – Smart Assistive Glasses for the Visually Impaired
+- Developed an assistive technology prototype for visually impaired users.
+- Integrated ultrasonic sensors for obstacle detection.
+- Used Raspberry Pi and a camera module for object detection.
+- Incorporated audio feedback and GPS-based navigation.
 
-**Key Implementations:**
-- Network topology design and device connectivity.
-- IP addressing and network configuration.
-- DHCP for automatic IP address assignment.
-- DNS and HTTP service configuration.
-- NAT/PAT and routing concepts.
-- Connectivity testing and troubleshooting.
-- Technical documentation and demonstration video.
+### 🚁 Drone Development
+- Worked on a drone development project involving hardware and embedded systems.
 
-**Technologies:** Cisco Packet Tracer, TCP/IP, DHCP, DNS, HTTP, NAT/PAT and Routing.
-
-### 2. EYRIS — Smart Assistive Glasses
-
-An award-winning final-year project designed to support visually impaired individuals through assistive technology.
-
-**Key Features:**
-- Ultrasonic-based obstacle detection.
-- Camera-based object detection.
-- Audio feedback and buzzer alerts.
-- GPS-based navigation assistance.
-- Raspberry Pi hardware integration.
-
-**Technologies:** Raspberry Pi, Python, Ultrasonic Sensors, Camera Module, GPS and Embedded Systems.
-
-### 3. Drone Development
-
-A practical engineering project involving drone development and hardware integration.
-
-**Focus:** Embedded Systems, Electronics and Hardware Prototyping.
-
-### 4. Traffic Light Controller
-
-A digital systems project focused on traffic signal control and sequencing logic.
-
-**Focus:** Digital Logic Design, Control Systems and Electronics.
+### 🚦 Traffic Light Controller
+- Developed a traffic light controller as a digital systems project.
 
 ---
 
-## 🏅 Certifications
+## 📜 Certifications
 
 ### Cisco Implementation and Administration (CCNA 200-301)
+- Completed through Coursera.
+- Completed on October 18, 2026.
 
-**Platform:** Coursera  
-**Completed:** October 18, 2026  
-**Program:** Three-course specialization
-
-Covered networking fundamentals, switching, routing, wireless networking, IP services, network security, automation, and troubleshooting.
-
-[![Verify Certificate](https://img.shields.io/badge/Verify_Certificate-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/share/e90e577961f3647054f83dfaadca9cbb)
+[![View Certificate](https://img.shields.io/badge/View-Coursera_Certificate-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/share/e90e577961f3647054f83dfaadca9cbb)
 
 ---
 
@@ -149,45 +106,45 @@ Covered networking fundamentals, switching, routing, wireless networking, IP ser
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shariqghori-eng&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=shariqghori-eng&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shariqghori-eng&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shariqghori-eng&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-<img width="90%" src="https://streak-stats.demolab.com?user=shariqghori-eng&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=shariqghori-eng&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies" />
+<img src="https://streak-stats.demolab.com?user=shariqghori-eng&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-## 👾 Pac-Man Contribution Graph
+## 🐍 Contribution Graph
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/shariqghori-eng/shariqghori-eng/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph" />
+<img src="https://raw.githubusercontent.com/shariqghori-eng/shariqghori-eng/output/pacman-contribution-graph.svg" alt="Pac-Man Contribution Graph" />
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
+## 🎮 Gaming
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shariqcsonly@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shariq-ghori-28991527a/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ghorifygaming)
-[![Dev.to](https://img.shields.io/badge/DEV.to-000000?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/shariq_ghori)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shariqghori-eng)
+[![Steam](https://img.shields.io/badge/STEAM-GHORIFY-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/Ghorify/)
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shariqcsonly@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shariq_Ghori-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shariq-ghori-28991527a/)
+[![YouTube](https://img.shields.io/badge/YouTube-Ghorify_Gaming-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ghorifygaming)
+[![Dev.to](https://img.shields.io/badge/Dev.to-Read_My_Posts-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/shariq_ghori)
+[![Steam](https://img.shields.io/badge/Steam-Ghorify-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/Ghorify/)
 
 </div>
 
@@ -195,8 +152,8 @@ Covered networking fundamentals, switching, routing, wireless networking, IP ser
 
 <div align="center">
 
-### ✨ Thanks for visiting my profile!
+### 💡 "Keep Learning. Keep Building. Keep Growing."
 
-**Building today. Innovating tomorrow.**
+![Profile Views](https://komarev.com/ghpvc/?username=shariqghori-eng&color=blueviolet&style=for-the-badge)
 
 </div>
