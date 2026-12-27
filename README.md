@@ -1,9 +1,14 @@
+
 <h1 align="center">Hi 👋, I'm Shariq Ghori</h1>
 
-<h3 align="center">Computer Systems Engineer | Technology Enthusiast</h3>
+<h3 align="center">Computer Systems Engineering Graduate | Technology Enthusiast</h3>
 
 <p align="center">
-  Exploring Networking, Cybersecurity, Artificial Intelligence and Software Development.
+  Networking • Cybersecurity • Artificial Intelligence • Software Development
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shariqghori-eng&label=Profile%20Views&color=blue&style=flat" alt="Profile Views" />
 </p>
 
 ---
@@ -13,52 +18,90 @@
 - 🎓 Computer Systems Engineering Graduate
 - 🌐 Interested in Network Infrastructure and Cybersecurity
 - 🤖 Exploring Artificial Intelligence and Machine Learning
-- 💻 Working on practical engineering and software projects
-- 🚀 Passionate about learning and building technology
+- 💻 Building practical software and engineering projects
+- 🚀 Passionate about learning and developing new technologies
 
-## 🛠️ Technical Interests
+## 🛠️ Technical Skills
 
+**Programming Languages**
+- Python
+- C++
+- JavaScript
+- HTML & CSS
+
+**Networking & Cybersecurity**
 - Computer Networking
-- Cybersecurity
-- Artificial Intelligence
-- Python & C++
-- Web Development
-- IoT & Embedded Systems
+- TCP/IP, DHCP, DNS
+- VLANs and Routing
+- Cisco Packet Tracer
+- Linux
 
-<h1 data-importer="text" align="center">Hey 👋What's Up?</h1>
+**Databases**
+- MySQL
+- MongoDB
 
-###
+**Embedded Systems & IoT**
+- Arduino
+- Raspberry Pi
+- Sensors and Hardware Prototyping
 
-<div data-importer="techs" align="center">
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="60" alt="storybook logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=graphql" height="60" alt="graphql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=go" height="60" alt="go logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=rust" height="60" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nestjs" height="60" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
-</div>
+**Development Tools**
+- Git & GitHub
+- Visual Studio Code
 
-###
+## 🚀 Featured Projects
 
-<div data-importer="socials" align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitch logo"  />
-  <img src="https://img.shields.io/static/v1?message=dev.to&logo=dev.to&label=&color=0A0A0A&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="devto logo"  />
-</div>
+- **EYRIS – Smart Assistive Glasses:** An assistive navigation project designed for visually impaired individuals.
+- **Computer Training Center Network:** Network infrastructure designed and simulated using Cisco Packet Tracer.
+- **Drone Development:** Hardware and embedded systems development.
+- **Traffic Light Controller:** Digital systems design project.
 
-###
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shariqghori-eng&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shariqghori-eng&layout=compact&theme=tokyonight" height="165" />
+</p>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shariqghori-eng/shariqghori-eng/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="mailto:YOUR-GMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="YOUR-LINKEDIN-URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="YOUR-YOUTUBE-URL">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="YOUR-INSTAGRAM-URL">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://github.com/shariqghori-eng">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR-DISCORD-URL">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+  <a href="YOUR-TWITCH-URL">
+    <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" />
+  </a>
+  <a href="YOUR-DEVTO-URL">
+    <img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Learning, building, and growing through technology.</i>
+</p>
