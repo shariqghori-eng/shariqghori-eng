@@ -1,9 +1,7 @@
 
 <h1 align="center">👋 Hi, I'm Shariq Ghori</h1>
 
-<h3 align="center">
-  Computer Systems Engineer | Technology Enthusiast
-</h3>
+<h3 align="center">Computer Systems Engineer | Technology Enthusiast</h3>
 
 <p align="center">
   Networking • Cybersecurity • Artificial Intelligence • Software Development
@@ -21,8 +19,8 @@
 - 🌐 Interested in Network Infrastructure and Cybersecurity.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
 - 💻 Interested in Software Development and Embedded Systems.
-- 🚀 Passionate about building practical technology projects.
-- 📚 Always learning, experimenting, and improving my technical skills.
+- 🚀 Passionate about practical engineering and technology projects.
+- 📚 Always learning, experimenting, and improving my skills.
 
 ---
 
@@ -31,25 +29,22 @@
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" alt="Programming Skills" />
 </p>
 
 ### Networking & Systems
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,bash" />
-</p>
-
 - TCP/IP, DNS, DHCP
-- VLANs and IP Addressing
-- Routing and Switching Fundamentals
+- IP Addressing and Subnetting
+- VLANs, Routing and Switching Fundamentals
 - Network Infrastructure
 - Cisco Packet Tracer
+- Linux
 
-### Databases & Development
+### Databases & Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,nodejs,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,nodejs,git,github,vscode" alt="Development Tools" />
 </p>
 
 ### Embedded Systems & IoT
@@ -65,27 +60,31 @@
 ## 🚀 Featured Projects
 
 ### 1. EYRIS – Smart Assistive Glasses
-An assistive technology project designed to help visually impaired people navigate their surroundings.
 
-- Object detection using a camera module.
-- Distance measurement using ultrasonic sensors.
+An award-winning assistive technology project designed to help visually impaired people navigate their surroundings.
+
+- Camera-based object detection.
+- Ultrasonic distance measurement.
 - GPS-based navigation support.
 - Audio and buzzer feedback.
 - Raspberry Pi-based implementation.
 
 ### 2. Network Infrastructure Simulation
-A computer networking project developed using Cisco Packet Tracer.
+
+A networking project developed using Cisco Packet Tracer.
 
 - Network topology design.
 - IP addressing and subnetting.
 - VLAN configuration.
 - DHCP and DNS services.
-- Routing and network connectivity testing.
+- Routing and connectivity testing.
 
 ### 3. Drone Development
+
 An engineering project involving drone development and hardware integration.
 
 ### 4. Traffic Light Controller
+
 A digital systems project focused on traffic signal control and logic implementation.
 
 ---
@@ -93,12 +92,12 @@ A digital systems project focused on traffic signal control and logic implementa
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shariqghori-eng&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shariqghori-eng&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shariqghori-eng&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shariqghori-eng&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shariqghori-eng&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=shariqghori-eng&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 ---
@@ -106,7 +105,12 @@ A digital systems project focused on traffic signal control and logic implementa
 ## 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shariqghori-eng&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+  <i>Working towards new milestones and achievements on GitHub.</i>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Always%20Learning-blue?style=for-the-badge&logo=github" alt="Always Learning" />
+  <img src="https://img.shields.io/badge/Building-Projects-success?style=for-the-badge" alt="Building Projects" />
 </p>
 
 ---
@@ -115,28 +119,28 @@ A digital systems project focused on traffic signal control and logic implementa
 
 <p align="center">
   <a href="mailto:YOUR_GMAIL_ADDRESS">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="YOUR_YOUTUBE_URL">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
   <a href="YOUR_INSTAGRAM_URL">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="https://github.com/shariqghori-eng">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="YOUR_DISCORD_URL">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
   <a href="YOUR_TWITCH_URL">
-    <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" />
+    <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" />
   </a>
   <a href="YOUR_DEVTO_URL">
-    <img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" />
+    <img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" />
   </a>
 </p>
 
@@ -145,18 +149,11 @@ A digital systems project focused on traffic signal control and logic implementa
 ## 👾 Pac-Man Contribution Graph
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/shariqghori-eng/shariqghori-eng/output/pacman-contribution-graph-dark.svg">
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/shariqghori-eng/shariqghori-eng/output/pacman-contribution-graph.svg">
-    <img
-      alt="Pac-Man Contribution Graph"
-      src="https://raw.githubusercontent.com/shariqghori-eng/shariqghori-eng/output/pacman-contribution-graph.svg"
-      width="100%">
-  </picture>
+  <img
+    src="https://raw.githubusercontent.com/shariqghori-eng/shariqghori-eng/output/pacman-contribution-graph.svg"
+    alt="Pac-Man Contribution Graph"
+    width="100%"
+  />
 </p>
 
 ---
