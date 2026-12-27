@@ -3,15 +3,17 @@
 
 # Hi 👋, I'm Shariq Ghori
 
-### Computer Systems Engineer | Master's Student at NED University
+### Computer Systems Engineer | Master's Student in Cybersecurity
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Computer+Systems+Engineer;Master's+Student+at+NED+University;Exploring+Networking+%26+Cybersecurity;Building+Practical+Technology+Solutions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Computer+Systems+Engineer;Master's+Student+in+Cybersecurity;Exploring+Computer+Network+%26+System+Security;Building+Practical+Technology+Solutions" alt="Typing SVG" />
 
 <br/>
 
 [![Steam](https://img.shields.io/badge/STEAM-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/Ghorify/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shariqghori-eng)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shariq-ghori-28991527a/)
+[![Discord](https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/sha_riq)
+[![Rockstar Games](https://img.shields.io/badge/ROCKSTAR_GAMES-FCAF17?style=for-the-badge&logo=rockstargames&logoColor=black)](https://socialclub.rockstargames.com/member/ShariqGhori?id=152621308)
 
 </div>
 
@@ -19,14 +21,14 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Systems Engineer currently pursuing my Master's at **NED University of Engineering & Technology**, with an academic focus on **Computer Network & System Security**.
+I'm a Computer Systems Engineer currently pursuing my Master's at **NED University of Engineering & Technology**, with an academic focus on **Cybersecurity – Computer Network & System Security**.
 
 I'm passionate about networking, cybersecurity, software development, embedded systems, and emerging technologies.
 
 - 🎓 BE in Computer Systems Engineering from Muhammad Ali Jinnah University.
 - 🎓 Currently pursuing Master's at NED University of Engineering & Technology.
-- 🔐 Academic focus: Computer Network & System Security.
-- 🌐 Interested in network infrastructure, system administration, and cybersecurity.
+- 🔐 Specialization: Cybersecurity – Computer Network & System Security.
+- 🌐 Interested in network infrastructure, system administration, and information security.
 - 💻 Working with Python, C++, JavaScript, and web technologies.
 - 🚀 Building practical projects to strengthen my technical skills.
 - 📚 Always learning and exploring new technologies.
@@ -37,10 +39,8 @@ I'm passionate about networking, cybersecurity, software development, embedded s
 
 | Degree | Institution | Duration |
 |---|---|---|
-| Master's – Computer Science | NED University of Engineering & Technology | 2026 – Present |
+| Master's – Cybersecurity / Computer Network & System Security | NED University of Engineering & Technology | 2026 – Present |
 | BE – Computer Systems Engineering | Muhammad Ali Jinnah University (MAJU) | 2022 – 2026 |
-
-**Master's Academic Focus:** Computer Network & System Security
 
 ---
 
@@ -112,7 +112,7 @@ I'm passionate about networking, cybersecurity, software development, embedded s
 - Completed through Coursera.
 - Completed on October 18, 2026.
 
-[![View Certificate](https://img.shields.io/badge/View-Coursera_Certificate-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/share/e90e577961f3647054f83dfaadca9cbb)
+[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/share/e90e577961f3647054f83dfaadca9cbb)
 
 ---
 
@@ -150,11 +150,13 @@ I'm passionate about networking, cybersecurity, software development, embedded s
 
 ---
 
-## 🎮 Gaming
+## 🎮 Gaming Profiles
 
 <div align="center">
 
 [![Steam](https://img.shields.io/badge/STEAM-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/Ghorify/)
+
+[![Rockstar Games](https://img.shields.io/badge/ROCKSTAR_GAMES-FCAF17?style=for-the-badge&logo=rockstargames&logoColor=black)](https://socialclub.rockstargames.com/member/ShariqGhori?id=152621308)
 
 </div>
 
@@ -168,7 +170,7 @@ I'm passionate about networking, cybersecurity, software development, embedded s
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shariq-ghori-28991527a/)
 [![YouTube](https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ghorifygaming)
 [![Dev.to](https://img.shields.io/badge/DEV.TO-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/shariq_ghori)
-[![Steam](https://img.shields.io/badge/STEAM-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/Ghorify/)
+[![Discord](https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/sha_riq)
 
 </div>
 
