@@ -21,13 +21,13 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Systems Engineer currently pursuing my Master's at **NED University of Engineering & Technology**, with an academic focus on **Cybersecurity – Computer Network & System Security**.
+I'm a Computer Systems Engineer currently pursuing my Master's at **NED University of Engineering & Technology**, focusing on **Cybersecurity – Computer Network & System Security**.
 
 I'm passionate about networking, cybersecurity, software development, embedded systems, and emerging technologies.
 
 - 🎓 BE in Computer Systems Engineering from Muhammad Ali Jinnah University.
 - 🎓 Currently pursuing Master's at NED University of Engineering & Technology.
-- 🔐 Specialization: Cybersecurity – Computer Network & System Security.
+- 🔐 Academic specialization: Cybersecurity – Computer Network & System Security.
 - 🌐 Interested in network infrastructure, system administration, and information security.
 - 💻 Working with Python, C++, JavaScript, and web technologies.
 - 🚀 Building practical projects to strengthen my technical skills.
@@ -39,7 +39,7 @@ I'm passionate about networking, cybersecurity, software development, embedded s
 
 | Degree | Institution | Duration |
 |---|---|---|
-| Master's – Cybersecurity / Computer Network & System Security | NED University of Engineering & Technology | 2026 – Present |
+| Master's – Cybersecurity (Computer Network & System Security) | NED University of Engineering & Technology | 2026 – Present |
 | BE – Computer Systems Engineering | Muhammad Ali Jinnah University (MAJU) | 2022 – 2026 |
 
 ---
@@ -120,21 +120,11 @@ I'm passionate about networking, cybersecurity, software development, embedded s
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=shariqghori-eng&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=shariqghori-eng&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shariqghori-eng&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shariqghori-eng&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <img src="https://streak-stats.demolab.com?user=shariqghori-eng&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=shariqghori-eng&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
 
 </div>
 
