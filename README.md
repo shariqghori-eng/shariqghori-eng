@@ -1,16 +1,13 @@
-<!-- ===================================================== -->
-<!--                 SHARIQ GHORI - PROFILE                -->
-<!-- ===================================================== -->
 
 <div align="center">
 
 # Hi there, I'm Shariq Ghori 👋
 
-### Computer Systems Engineer | Networking & Cybersecurity Enthusiast
+### Computer Systems Engineer
 
-**Networking & Systems Security • Cybersecurity • Artificial Intelligence • Software Development**
+**Networking • Cybersecurity • Artificial Intelligence • Software Development**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=750&lines=Computer+Systems+Engineer;Master's+Focus%3A+Networking+%26+Systems+Security;Exploring+Cybersecurity+%26+AI;Building+Practical+Technology+Solutions" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=750&lines=Computer+Systems+Engineer;Building+Practical+Technology+Solutions;Exploring+Networking+and+Cybersecurity;Learning+and+Innovating+Every+Day" alt="Animated introduction" />
 
 <br/>
 
@@ -27,33 +24,33 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Systems Engineering graduate** interested in designing, building, and understanding practical technology solutions.
+I'm a **Computer Systems Engineering graduate** passionate about technology, engineering, and developing practical solutions.
 
-My interests bring together computer networking, infrastructure, cybersecurity, artificial intelligence, and software development. I enjoy learning by building projects, experimenting with technologies, and solving real-world technical problems.
+My interests span computer networking, cybersecurity, artificial intelligence, software development, and embedded systems. I enjoy exploring new technologies, working on hands-on projects, and continuously improving my technical skills.
 
-I'm particularly focused on developing my expertise in **Networking and Systems Security**, while continuing to explore cybersecurity, automation, and AI.
+I'm also pursuing advanced academic development in **Networking and Systems Security at NED University**.
 
 - 🎓 Computer Systems Engineering graduate.
-- 🌐 Academic focus: **Networking & Systems Security — NED University**.
-- 🔐 Interested in network security, cybersecurity, and infrastructure.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 💻 Building projects in networking, programming, and embedded systems.
-- 🚀 Always learning, experimenting, and improving.
+- 🌐 Interested in network infrastructure and systems administration.
+- 🔐 Exploring cybersecurity and network security.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💻 Developing practical software and engineering projects.
+- 🚀 Focused on continuous learning and professional growth.
 
 ---
 
 ## 🎓 Education
 
-| Qualification | Institution | Focus |
+| Qualification | Institution | Specialization |
 |---|---|---|
-| Bachelor's in Computer Systems Engineering | Muhammad Ali Jinnah University (MAJU) | Computer Systems Engineering |
-| Master's Academic Focus | NED University | Networking & Systems Security |
+| Master's Studies | NED University of Engineering & Technology | Networking and Systems Security |
+| Bachelor's Degree | Muhammad Ali Jinnah University (MAJU) | Computer Systems Engineering |
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming & Development
+### Programming & Web Development
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -64,7 +61,6 @@ I'm particularly focused on developing my expertise in **Networking and Systems 
 ### Networking & Cybersecurity
 
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Networking](https://img.shields.io/badge/Computer_Networking-0078D4?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 - TCP/IP, IP Addressing and Subnetting
@@ -81,7 +77,7 @@ I'm particularly focused on developing my expertise in **Networking and Systems 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
-### Tools
+### Development Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -93,45 +89,45 @@ I'm particularly focused on developing my expertise in **Networking and Systems 
 
 ### 1. Cisco Packet Tracer — Network Infrastructure Simulation
 
-[![Project Repository](https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/shariqghori-eng/Cisco-Packet-Tracer-Network-Infrastructure)
+[![View Project](https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/shariqghori-eng/Cisco-Packet-Tracer-Network-Infrastructure)
 
 Designed and configured a simulated network infrastructure for a Computer Training Center using Cisco Packet Tracer.
 
-**Key implementations:**
+**Key Implementations:**
 - Network topology design and device connectivity.
 - IP addressing and network configuration.
 - DHCP for automatic IP address assignment.
 - DNS and HTTP service configuration.
 - NAT/PAT and routing concepts.
 - Connectivity testing and troubleshooting.
-- Documentation with screenshots and a demonstration video.
+- Technical documentation and demonstration video.
 
-**Technologies:** Cisco Packet Tracer, TCP/IP, DHCP, DNS, HTTP, NAT/PAT, Routing.
+**Technologies:** Cisco Packet Tracer, TCP/IP, DHCP, DNS, HTTP, NAT/PAT and Routing.
 
 ### 2. EYRIS — Smart Assistive Glasses
 
 An award-winning final-year project designed to support visually impaired individuals through assistive technology.
 
-**Key features:**
+**Key Features:**
 - Ultrasonic-based obstacle detection.
 - Camera-based object detection.
 - Audio feedback and buzzer alerts.
 - GPS-based navigation assistance.
-- Raspberry Pi-based hardware integration.
+- Raspberry Pi hardware integration.
 
-**Technologies:** Raspberry Pi, Python, Ultrasonic Sensors, Camera Module, GPS, Embedded Systems.
+**Technologies:** Raspberry Pi, Python, Ultrasonic Sensors, Camera Module, GPS and Embedded Systems.
 
 ### 3. Drone Development
 
 A practical engineering project involving drone development and hardware integration.
 
-**Focus:** Embedded systems, electronics, and hardware prototyping.
+**Focus:** Embedded Systems, Electronics and Hardware Prototyping.
 
 ### 4. Traffic Light Controller
 
 A digital systems project focused on traffic signal control and sequencing logic.
 
-**Focus:** Digital Logic Design, Control Systems, and Electronics.
+**Focus:** Digital Logic Design, Control Systems and Electronics.
 
 ---
 
@@ -139,13 +135,13 @@ A digital systems project focused on traffic signal control and sequencing logic
 
 ### Cisco Implementation and Administration (CCNA 200-301)
 
-**Issued by:** Coursera  
+**Platform:** Coursera  
 **Completed:** October 18, 2026  
 **Program:** Three-course specialization
 
 Covered networking fundamentals, switching, routing, wireless networking, IP services, network security, automation, and troubleshooting.
 
-[![View Certificate](https://img.shields.io/badge/Verify_Certificate-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/share/e90e577961f3647054f83dfaadca9cbb)
+[![Verify Certificate](https://img.shields.io/badge/Verify_Certificate-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/share/e90e577961f3647054f83dfaadca9cbb)
 
 ---
 
