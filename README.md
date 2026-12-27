@@ -63,10 +63,20 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shariqghori-eng&layout=compact&theme=tokyonight" height="165" />
 </p>
 
-## 🐍 Contribution Snake
+---
+
+## 👾 Pac-Man Contribution Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shariqghori-eng/shariqghori-eng/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shariqghori-eng/shariqghori-eng/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shariqghori-eng/shariqghori-eng/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/shariqghori-eng/shariqghori-eng/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
+
+<p align="center">
+  <i>Generated with <a href="https://github.com/abozanona/pacman-contribution-graph">Pac-Man Contribution Graph</a></i>
 </p>
 
 ---
